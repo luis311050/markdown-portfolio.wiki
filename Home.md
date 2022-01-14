@@ -1,3 +1,5 @@
-- [ ] Activar GitHub Pages
-- [ ] Hacer un esquema de mi portafolio
-- [ ] Presentarme al mundo
+- [x] Puedes usar marcado adicional, incluyendo @menciones, #referencias, [enlaces](url), **énfasis** y <del>etiquetas HTML</del>.
+- [x] Se requiere la sintaxis de listas.
+  - ¡También puedes anidar listas, unas dentro de otras!
+- [x] Este elemento está completado.
+- [ ] Este elemento está sin completar.
