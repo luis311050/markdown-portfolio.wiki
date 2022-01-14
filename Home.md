@@ -1,0 +1,3 @@
+- [ ] Activar GitHub Pages
+- [ ] Hacer un esquema de mi portafolio
+- [ ] Presentarme al mundo
